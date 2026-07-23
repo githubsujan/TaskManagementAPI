@@ -8,7 +8,7 @@ namespace TaskManagementAPI.API.Controllers;
 public class TaskController : ControllerBase
 {
     [HttpGet("list")]
-    public IActionResult Get()
+    public IActionResult List()
     {
         return Ok(new List<Task>());
     }
@@ -22,7 +22,7 @@ public class TaskController : ControllerBase
     [HttpPost] 
     public IActionResult Create([FromBody] Task task)
     {
-        return CreatedAtAction(nameof(Get), new {}, task);
+        return CreatedAtAction(nameof(List), new {}, task);
     }
 
     [HttpPut("{id:int}")] 
