@@ -5,7 +5,7 @@ Accept: application/json
 
 ###
 
-GET {{TaskManagementAPI.API_HostAddress}}/api/task/search?name=repo
+GET {{TaskManagementAPI.API_HostAddress}}/api/task/search?name=repo&&pageNumber=2&&pageSize=10
 Accept: application/json
 
 ###
@@ -23,13 +23,13 @@ Content-Type: application/json
 
 ###
 
-PUT {{TaskManagementAPI.API_HostAddress}}/api/task/1
+PUT {{TaskManagementAPI.API_HostAddress}}/api/task/12
 Accept: application/json
 Content-Type: application/json
 
 {
   "id": 1,
-  "title": "Create new repo",
+  "title": "Create new repo updated",
   "description": "This task creates new repo",
   "status": "NotStarted",
   "priority": "Low"
@@ -42,11 +42,7 @@ Accept: application/json
 Content-Type: application/json
 
 {
-  "id": 1,
-  "title": "Create new repo",
-  "description": "This task creates new repo",
-  "status": "NotStarted",
-  "priority": "Low"
+  "id": 1
 }
 
 ###

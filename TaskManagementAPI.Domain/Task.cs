@@ -18,12 +18,12 @@ public class Task
     [Required]
     [MaxLength(100)]
     [Column("status")]
-    public Status Status { get; set; } = Status.NotStarted;
+    public string Status { get; set; } = string.Empty;
     
     [Required]
     [MaxLength(100)]
     [Column("priority")]
-    public Priority Priority { get; set; } = Priority.Low;
+    public string Priority { get; set; } = string.Empty;
 }
 
 public enum Status

@@ -1,6 +1,8 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using TaskManagementAPI.Application.ServiceInterfaces;
+using TaskManagementAPI.Infrastructure.Services;
 
 namespace TaskManagementAPI.Infrastructure;
 
@@ -12,8 +14,7 @@ public static class DependencyInjection
         services.AddDbContext<ApplicationDbContext>(options =>
                 options.UseInMemoryDatabase("TaskDb"));
 
-        // Register custom repositories here...
-        // services.AddScoped<IUserRepository, UserRepository>();
+        services.AddScoped<ITaskService, TaskService>();
 
         return services;
     }
