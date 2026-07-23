@@ -1,0 +1,52 @@
+@TaskManagementAPI.API_HostAddress = http://localhost:5177
+
+GET {{TaskManagementAPI.API_HostAddress}}/api/task/list
+Accept: application/json
+
+###
+
+GET {{TaskManagementAPI.API_HostAddress}}/api/task/search?name=repo
+Accept: application/json
+
+###
+
+POST {{TaskManagementAPI.API_HostAddress}}/api/task
+Accept: application/json
+Content-Type: application/json
+
+{
+  "title": "Create new repo",
+  "description": "This task creates new repo",
+  "status": "NotStarted",
+  "priority": "Low"
+}
+
+###
+
+PUT {{TaskManagementAPI.API_HostAddress}}/api/task/1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Create new repo",
+  "description": "This task creates new repo",
+  "status": "NotStarted",
+  "priority": "Low"
+}
+
+###
+
+DELETE  {{TaskManagementAPI.API_HostAddress}}/api/task/1
+Accept: application/json
+Content-Type: application/json
+
+{
+  "id": 1,
+  "title": "Create new repo",
+  "description": "This task creates new repo",
+  "status": "NotStarted",
+  "priority": "Low"
+}
+
+###
